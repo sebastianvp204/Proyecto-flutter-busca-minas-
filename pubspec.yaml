@@ -1,0 +1,12 @@
+name: buscaminas_flutter
+description: Un buscaminas simple con Flutter.
+publish_to: 'none'
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+  flutter: '>=3.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
